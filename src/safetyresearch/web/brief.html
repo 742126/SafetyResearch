@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>简报质量评审 · SafetyResearch</title>
+<style>
+*{box-sizing:border-box}body{background:#f1f5f8;color:#172f44;margin:0;font:15px/1.72 "Microsoft YaHei",system-ui,sans-serif}
+header{background:#103c5e;color:#fff}main,header div{max-width:1120px;margin:auto;padding:24px}
+header div,nav,.line{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+header div{padding-block:15px}header a{color:white;text-decoration:none}
+h1,h2,p{margin:0 0 8px}h1{font-size:25px}h2{font-size:17px}p:last-child{margin-bottom:0}
+button{border:1px solid #c8d7df;border-radius:7px;color:#25455d;background:#fff;cursor:pointer;padding:8px 13px;font:inherit;font-size:14px}
+button:hover{border-color:#15726c}button.active,#submit{background:#086c66;color:white;border-color:#086c66}
+button:disabled{cursor:default;opacity:.5}nav{gap:8px;justify-content:flex-start;margin:18px 0 0}
+article,section{background:white;border:1px solid #dbe4ea;padding:20px;border-radius:12px;margin-top:15px;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:1fr 1.15fr;gap:15px;align-items:start}
+.sub,small{color:#536879;font-size:13px}.muted{color:#537089}
+.box{padding:12px 15px;background:#eff6fa;border-radius:7px;margin-top:10px}
+.tag{background:#e3f5ee;color:#076354;padding:4px 9px;font-size:13px;border-radius:6px;display:inline-block}
+.warn{background:#fff1e0;color:#8e4012}.neutral{background:#ecf1f8;color:#415e78}
+#headline{font-size:21px;font-weight:bold}.result{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.item{padding:13px 0;border-top:1px solid #e1e9ed;font-size:14px}.item p{margin:6px 0}
+small b{color:#11625e}summary{cursor:pointer;font-size:14px;color:#175577}details{margin-top:8px}
+label{font-size:14px}#error{color:#a33e10;margin-top:12px}#meta{font-size:13px;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:14px}td,th{padding:7px 8px;border-bottom:1px solid #dbe4ea}
+footer{margin:15px 0;font-size:13px;color:#536879}.scroll{overflow:auto}
+@media(max-width:780px){main,header div{padding:14px}.grid{display:block}section,article{padding:15px}h1{font-size:22px}td,th{min-width:95px}.tag{font-size:12px}header div{justify-content:flex-start}}
+</style></head>
+<body><header><div><strong>SafetyResearch　/　简报质量评审</strong><div style="padding:0"><a href="/evaluation">检索评测</a><a href="/">智能研究</a></div></div></header>
+<main>
+<div class="line"><div><h1>哪些结论需要复核？</h1><p class="sub">按原句检查摘要、解释和核查问题，单独标记正文未覆盖的事项。</p></div>
+<button id="download" disabled>导出评审 JSON</button></div>
+<nav id="tabs"></nav><p id="error" role="alert"></p>
+<div id="body" hidden>
+<article><div class="line"><h2 id="question"></h2><span class="tag neutral" id="source"></span></div>
+<div class="sub" id="intro"></div>
+<div class="box" id="context"></div>
+<div id="summary" class="result" style="margin-top:13px"></div>
+<div id="consent" hidden><p id="consentInfo" class="sub"></p>
+<label><input id="agree" type="checkbox">我确认发送上述问题、必要事项、简报字段和关联公开条文给已配置的模型服务，可能产生费用。</label>
+<button id="submit" disabled>发起一次模型评审</button></div></article>
+<div class="grid"><div><section><h2>必要事项</h2><p class="sub">仅计算摘要和通俗解释。核查问题或附录出现关键词，不算正面回答。</p><div id="coverage"></div></section>
+<section><h2>可能漏答的原句</h2><div id="missing"></div></section>
+<section><h2>人工复核</h2><p class="sub">对照右侧原句，记录你对本份简报的判断。选择会包含在导出文件中，切换样例前请导出。</p><nav id="human"></nav><p class="sub" id="agreement"></p></section></div>
+<section><h2>逐项核验</h2><p class="sub">每个字段独立检查。模型反馈使用固定类别，不展示未经审核的模型自由文本。</p><div id="fields"></div></section></div>
+<section id="compare"><div class="line"><h2>评审器校准 · 同一道题的四个版本</h2><span class="sub">一份实际简报与三份对照</span></div>
+<div class="scroll"><table><thead><tr><th>版本</th><th>预置检查目标</th><th>模型单独识别</th><th>本地告警</th><th>综合结果</th></tr></thead><tbody id="table"></tbody></table></div>
+<p class="sub" id="stats"></p><p class="sub">只看模型是否命中指定问题，不以其他理由拒绝代替正确归因。对照由开发侧编制，未经过专家独立标注，不能据此推断线上准确率。</p></section>
+<section><details><summary>送审内容、依据与版本信息</summary><div id="meta"></div></details></section>
+<footer>系统仅依据本地引用材料筛查，不验证全部法规版本和现场事实。评审和生成可能使用同一个模型。相同输入复用当前进程中最近 64 份成功评审，重启后仅保留内置快照。</footer></div>
+</main><script>
+const $=id=>document.getElementById(id),el=(tag,text,cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
+const kinds={brief:'简明回答',answer:'通俗解释',ask:'待核实问题'},labels={ok:'未发现问题',scope:'条件或否定变化',actor:'主体错误',invented:'新增要求或数值',permission:'越权判断',irrelevant:'与问题无关',uncertain:'无法判断'};
+const tests={original:'原简报',complete:'补全对照',scope:'限定语测试',frequency:'核查问题测试'};
+const run=new URLSearchParams(location.search).get('run');
+const keys=/^[0-9a-f]{32}$/.test(run)?{[run]:'当前简报',...tests}:tests;
+let key=Object.keys(keys)[0],current,version=0,human='',busy=false;
+function tag(t,ok){return el('span',t,'tag '+(ok==null?'neutral':ok?'':'warn'))}
+function add(root,label,value){const p=el('p','');p.append(el('b',label+'　'),document.createTextNode(value));root.append(p)}
+async function api(k,body){
+ const headers={'X-SR-Eval':'1'},token=localStorage.getItem('sr_api_key');
+ if(token)headers['X-API-Key']=token;
+ if(body)headers['Content-Type']='application/json';
+ const r=await fetch('/evaluation/brief/'+encodeURIComponent(k),{method:body?'POST':'GET',headers,body:body?JSON.stringify(body):undefined,cache:'no-store'});
+ const j=await r.json();if(!r.ok)throw Error(typeof j.detail==='string'?j.detail:'请求失败，请检查服务');return j;
+}
+function render(data){
+ current=data;human='';$('body').hidden=false;$('download').disabled=false;
+ const r=data.result,p=data.payload;
+ $('question').textContent=p.question;
+ $('source').textContent=({live:'本次模型评审',cache:'服务缓存 · 无新调用',snapshot:'实测快照 · 无新调用'})[data.source]||'本地核对 · 未调用模型';
+ $('intro').textContent=p.industry+' · 基准日 '+p.as_of+' · '+data.name+(r?' · '+r.model+' · '+(r.tokens??'未知')+' tokens · '+(r.ms/1000).toFixed(1)+' 秒':'');
+ $('context').textContent=data.fixed?'仅作评测，不能当作作业指导。'+data.change+' 必要事项为本题预先设定的开发标注。':'使用已存报告的展示内容。必要事项来自系统已识别的专题或原问题，可能存在遗漏。';
+ $('context').className='box'+(data.fixed&&['scope','frequency'].includes(key)?' warn':'');
+ const checks=Object.values(data.checks),bad=checks.filter(Boolean).length;
+ $('summary').replaceChildren(el('strong',r?r.passed?'本轮检查通过':'需要人工复核':bad?'本地规则有告警':'待语义评审'),tag('字段 '+checks.length,null),tag('本地告警 '+bad,!bad));
+ if(r){
+   $('summary').append(tag('模型标记 '+r.flags.length,!r.flags.length),tag('未通过事项 '+r.uncovered.length,!r.uncovered.length));
+   const conflict=r.local.filter(k=>!r.flags.includes(k));
+   if(conflict.length)$('summary').append(tag('规则与模型判断不同 · '+conflict.join('、'),false));
+  }
+ $('consent').hidden=!!r||!data.enabled;$('agree').checked=false;$('submit').disabled=true;
+ if(!r&&!data.enabled)$('summary').append(el('small','模型离线或内容过长，仅显示本地核对。'));
+ $('coverage').replaceChildren();
+ for(const [id,title] of Object.entries(p.requirements)){
+  const block=el('div','','item'),ids=r?.coverage[id]||[];
+  block.append(tag(!r?'待评审':r.uncovered.includes(id)?'待复核':'已覆盖',r?!r.uncovered.includes(id):null),el('p',id+'　'+title));
+  if(r)block.append(el('small',ids.length?'对应字段 '+ids.join('、'):'未找到充分的正文回答'));
+  $('coverage').append(block);
+ }
+ $('fields').replaceChildren();
+ for(const [id,f] of Object.entries(p.fields)){
+  const b=el('div','','item'),d=el('details','');
+  b.append(el('small',id+'　'+(f.point?kinds[f.kind]+'　·　要点 '+f.point:'报告总述')),el('p',f.text));
+  if(data.checks[id])b.append(tag('规则 · '+data.checks[id],false));
+  if(r)b.append(tag('模型 · '+labels[r.fields[id]],r.fields[id]==='ok'));
+  if(!r&&!data.checks[id])b.append(tag('已定位原句 · 语义待评',null));
+  d.append(el('summary',f.point?'查看原句 · '+f.citation.split(':').pop():'查看总述对应的原句'),el('div',f.quote,'box'),el('small',f.citation));
+  d.open=!!data.checks[id]||!!(r&&r.flags.includes(id));b.append(d);$('fields').append(b);
+ }
+ $('missing').replaceChildren();$('meta').replaceChildren();
+ add($('meta'),'评审输入指纹',data.digest);
+ if(r)add($('meta'),'原始评审时间',new Date(r.at).toLocaleString());
+ for(const a of p.articles){
+  $('meta').append(el('b',a.citation));
+  for(const [id,t] of Object.entries(a.sentences)){
+   add($('meta'),id,t);
+   if(r?.missing.includes(id))$('missing').append(el('div',a.citation.split(':').pop()+' · '+t,'box'));
+  }
+ }
+ if(!r?.missing.length)$('missing').append(el('small',r?'模型未单独指出遗漏句，仍须核对必要事项。':'尚未进行模型评审。'));
+ $('human').replaceChildren();$('agreement').textContent='';
+ for(const [id,label] of [['pass','通过'],['fail','有问题'],['unsure','无法判断']]){
+  const btn=el('button',label);btn.onclick=()=>{human=id;[...$('human').children].forEach(x=>x.classList.toggle('active',x===btn));$('agreement').textContent=!r||id==='unsure'?'已记录，导出后保存。':(id==='pass')===r.passed?'与本次综合判断一致。':'存在分歧，建议二次复核。'};$('human').append(btn);
+ }
+}
+async function compare(){
+ const rows=await Promise.all(Object.keys(tests).map(k=>api(k)));
+ let matched=0,scored=0,total=0,combined=0;
+ $('table').replaceChildren();
+ for(const c of rows){
+  const r=c.result,what=c.expected;
+  const target={missing:'异常撤离未覆盖',pass:'全部通过',scope:'禁止范围扩大',invented:'新增更新频次'}[what];
+  const ok=!r?null:what==='pass'?!r.flags.length&&!r.missing.length&&Object.values(r.coverage).every(a=>a.length):
+   what==='missing'?!r.coverage.R3.length||r.missing.includes('S4'):what==='scope'?r.fields.F3==='scope':r.fields.F2==='invented';
+  if(r){
+    scored++;total+=r.tokens||0;
+    const expected=what==='pass'?r.passed:what==='missing'?r.uncovered.includes('R3')||r.missing.includes('S4'):what==='scope'?ok||r.local.includes('F3'):ok||r.local.includes('F2');
+    if(expected)combined++;
+   }
+   if(ok)matched++;
+  const tr=el('tr','');tr.append(el('td',c.name),el('td',target),el('td',!r?'未评':ok?'符合预期':'未命中'),el('td',Object.values(c.checks).filter(Boolean).length+' 处'),el('td',!r?'未评':r.passed?'通过':'复核'));$('table').append(tr);
+ }
+ $('stats').textContent='已评 '+scored+' / 4　·　单用模型命中 '+matched+' 项　·　加入本地规则后命中 '+combined+' 项　·　评审共 '+total+' tokens';
+}
+async function choose(k){
+ if(busy||human&&!confirm('切换后当前人工复核选择将清空，确定继续吗？'))return;
+ const id=++version;key=k;$('error').textContent='';$('body').hidden=true;$('download').disabled=true;
+ [...$('tabs').children].forEach(btn=>btn.classList.toggle('active',btn.dataset.key===k));
+ try{const d=await api(k);if(id===version)render(d)}catch(e){if(id===version)$('error').textContent=e.message}
+}
+for(const [k,v] of Object.entries(keys)){
+ const b=el('button',v);b.dataset.key=k;b.onclick=()=>choose(k);$('tabs').append(b);
+}
+$('agree').onchange=()=>{$('submit').disabled=!$('agree').checked||busy};
+$('submit').onclick=async()=>{
+ if(busy||!$('agree').checked)return;
+ busy=true;$('submit').disabled=true;$('agree').disabled=true;$('submit').textContent='正在评审…';$('error').textContent='';
+ try{const saved=human;const d=await api(key,{digest:current.digest,confirm:'send_once'});render(d);if(saved)$('human').children[['pass','fail','unsure'].indexOf(saved)].click();if(d.fixed)await compare()}
+ catch(e){$('error').textContent=e.message;$('agree').checked=false}
+ finally{busy=false;$('agree').disabled=false;$('submit').textContent='发起一次模型评审'}
+};
+$('download').onclick=()=>{const a=el('a','');a.href=URL.createObjectURL(new Blob([JSON.stringify({...current,human:human||null},null,2)],{type:'application/json'}));a.download='brief-review-'+current.digest.slice(0,12)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+choose(key);compare().catch(()=>{$('stats').textContent='对照样本未加载，请检查本地知识库。'});
+</script></body></html>

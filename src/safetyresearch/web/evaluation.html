@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>评测中心 · SafetyResearch</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#142e45;font:15px/1.65 "Microsoft YaHei",system-ui,sans-serif}header{background:#103c5e;color:white}
+main,header div{max-width:1140px;margin:auto;padding:22px 26px}header div,.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header div{padding-block:16px}header a{color:#d6edf5;text-decoration:none}
+h1,h2,p{margin:0}h1{font-size:26px}h2{font-size:17px;margin-bottom:10px}
+small,.muted{font-size:13px;color:#536c80}button,input,select{font:inherit;border-radius:8px;padding:7px 13px;background:white;color:#21466a;border:1px solid #cbd7e3;max-width:100%}
+button{cursor:pointer;font-size:14px}button:hover{border-color:#087f79}button:disabled{opacity:.55;cursor:wait}button[aria-pressed=true],#start{background:#076963;color:white;border-color:#076963}
+section{background:white;border:1px solid #dce4ec;border-radius:13px;margin-top:16px;padding:20px}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}#state{font-size:14px;margin-top:10px}#err{color:#9b371c}progress{width:100%;accent-color:#077b75}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}
+.kpi{font-weight:700;font-size:23px;letter-spacing:-.4px}.pill{display:inline-block;color:#166657;font-weight:600;background:#e5f5ee;border-radius:6px;font-size:13px;padding:3px 8px}
+.warn{color:#963e18;background:#fff1df}
+.bar{display:grid;grid-template-columns:100px 1fr 60px;align-items:center;gap:12px;margin:13px 0;font-size:14px}
+.rail{background:#edf1f5;height:14px;border-radius:4px;overflow:hidden}.fill{height:100%;background:#0c857b}.bar:first-child .fill{background:#758da1}.bar:nth-child(2) .fill{background:#397bad}
+.bar b{text-align:right}.stats{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:12px 0}
+details{border-top:1px solid #e0e8ef;padding:11px 0;overflow-wrap:anywhere}summary{cursor:pointer;font-size:14px}summary:hover{color:#076963}
+.detail{padding:10px 12px;background:#f6f9fc;border-radius:7px;margin-top:9px;font-size:14px;line-height:1.85}
+.detail b{color:#145880}#list{margin-top:14px}#list summary span{margin:0 7px 0 0}
+footer{padding:18px 0;font-size:13px;color:#536c80}#source{font-size:13px;color:#536c80}
+#filters button{padding:5px 10px}#rules{font-size:14px}#meta{overflow-wrap:anywhere}
+@media(max-width:820px){.grid{display:block}main{padding:16px 12px}section{padding:15px}h1{font-size:22px}.bar{grid-template-columns:86px 1fr 52px;gap:8px}header div{padding:12px}.kpi{font-size:21px}.stats{gap:10px}input{width:100%}}
+</style></head><body>
+<header><div><strong>SafetyResearch　 /　评测中心</strong><a href="/brief-eval">AI 简报质量评审 →</a><a href="/">← 返回智能研究</a></div></header>
+<main>
+<div class="row"><div><h1>多智能体检索回归</h1><p class="muted">同一题目，三种检索流程。每题最多引用 4 条，关闭大模型生成。</p></div>
+<div class="controls"><select id="plan" aria-label="回放范围"><option value="quick">快速演示 · 6 题</option><option value="focus">口语回归 · 20 题</option><option value="full">完整回归 · 124 题</option></select><button id="start">开始回放</button><button id="stop" hidden>停止</button></div></div>
+<p id="state" role="status"></p><progress id="progress" hidden></progress><p id="err" role="alert"></p>
+<div id="report" hidden>
+<section>
+<div class="row"><div><div id="source"></div><div id="gate" class="kpi"></div></div>
+<div class="controls"><button id="sample">内置实测</button><button id="latest">本次结果</button><button id="download">导出 JSON</button></div></div>
+<div class="stats" id="stats"></div>
+<small>回归通过表示相对修复前基线和内置实测快照未发现指定退步。已知漏拦仍需处理，不代表合规结论或 AI 报告正确率。</small>
+</section>
+<div class="grid"><section><h2>复合问题 · 目标条文找全数</h2><div id="bars"></div><p id="recovery" class="muted"></p></section>
+<section><h2>与修复前版本对比</h2><div id="groups"></div><p class="muted">找全允许多引。拒判要求无引用且明确保留意见。边界题只检查是否误启专题。</p></section></div>
+<section><div class="row"><h2>逐题回放</h2><input type="search" placeholder="搜索题号、问题或条文" aria-label="搜索题号、问题或条文" id="query"></div>
+<div id="filters" class="controls"></div><div id="list"></div></section>
+<section><div class="row"><h2>释义筛查 · 正误对照</h2><button id="showRules">查看误判</button></div><p id="rules"></p>
+<p class="muted">固定的 81 对虚构制度句。分别测错句拦截和正常改写保留。只运行本地规则，这些样本已用于调试。</p><div id="mistakes" hidden></div></section>
+<section><details><summary>实验配置、判定规则和版本指纹</summary><div id="meta" class="detail"></div></details></section></div>
+<footer>每次回放只读取项目内置题集。最新一次完成结果保存在当前服务内存中，重启前可下载留存。快速演示是人工选取的回归案例。</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const mk=(tag,text,cls='')=>{const n=document.createElement(tag);n.className=cls;n.textContent=text;return n};
+const modes={plain:'普通检索',split:'仅分项初检',current:'初检＋补查'},names={quick:'快速演示',focus:'口语回归',full:'完整回归'};
+const groupNames={complex:'复合题找全',simple:'单项题找全',guard:'按预期拒判',boundary:'未误启专题'};
+const steps={initial:'初检',followup:'补查',budget:'已达预算',missing:'未找到',rejected:'未通过核验',pending:'待处理'};
+let data,selected=0,liveTime='',timer,version=0;
+const filters=[['全部',()=>true],['较旧版改善',r=>r.improved],['补查找全',r=>r.diagnosis==='补查找全'],['复合题多引',r=>r.group==='complex'&&r.precision<1&&r.got.length>0],['存在退步',r=>r.regressions.length],['未通过',r=>!r.exact],['拒判与边界',r=>['guard','boundary'].includes(r.group)]];
+async function api(path,body){
+ const headers={'X-SR-Eval':'1'},key=localStorage.getItem('sr_api_key');
+ if(key)headers['X-API-Key']=key;
+ if(body)headers['Content-Type']='application/json';
+ const res=await fetch('/evaluation/'+path,{method:body?'POST':'GET',headers,body:body?JSON.stringify(body):undefined,cache:'no-store'});
+ const json=await res.json();if(!res.ok)throw Error(typeof json.detail==='string'?json.detail:'评测请求失败');return json;
+}
+function detail(root,label,value){const p=mk('div','');p.append(mk('b',label+'　'),document.createTextNode(value));root.append(p)}
+function cite(refs){return refs.map(([doc,n])=>doc+' 第'+n+'条').join('、')||'无'}
+function renderList(){
+ const list=$('list'),q=$('query').value.trim().toLowerCase();list.replaceChildren();
+ const subset=data.rows.filter(filters[selected][1]).filter(r=>(r.id+r.question+cite(r.target)+cite(r.got)).toLowerCase().includes(q));
+ for(const r of subset){
+  const entry=mk('details',''),head=mk('summary',''),body=mk('div','','detail');
+  head.append(mk('span',r.id,'muted'),mk('span',r.diagnosis,'pill'+(r.exact?'':' warn')));
+  if(r.improved)head.append(mk('span','改善','pill'));
+  if(r.regressions.length)head.append(mk('span','退步','pill warn'));
+  head.append(document.createTextNode(r.question));
+  detail(body,'题目',r.suite+' / '+r.industry+' / '+r.as_of+' / '+groupNames[r.group]);
+  detail(body,'目标',r.target.length?cite(r.target):groupNames[r.group]);
+  detail(body,'修复前',cite(r.previous.got)+' · '+(r.previous.scope||'未启用专题'));
+  for(const [k,v] of Object.entries(modes))detail(body,v,cite(r.compare[k].got)+' · '+r.compare[k].ms+' ms');
+  detail(body,'专题',r.scope||'未启用专题');
+  for(const p of r.steps)detail(body,p.label,(p.trigger?'命中“'+p.trigger+'”':'清单模板')+' → '+steps[p.source]+' → '+(p.citation||'无引用')+(p.page?' · 标准候选页 '+p.page:''));
+  if(r.followups?.length)detail(body,'补查事项',r.followups.join('、'));
+  if(r.reason)detail(body,'保留意见',r.reason);
+  if(r.target.length){
+   const extra=r.got.filter(([doc,n])=>!r.target.some(([t,i])=>doc===t&&n===i));
+   if(extra.length)detail(body,'标注外引用',cite(extra)+' · 需要人工判断是否相关');
+  }
+  if(r.missing.length)detail(body,'未找全',cite(r.missing));
+  if(r.regressions.length)detail(body,'回归告警',r.regressions.join('、'));
+  entry.append(head,body);list.append(entry);
+ }
+ if(!subset.length)list.append(mk('p','当前筛选条件没有匹配的题目。','muted'));
+}
+function draw(source){
+ $('report').hidden=false;const s=data.summary,misses=data.checks.filter(r=>r.miss||r.false_reject);
+ $('source').textContent=(source==='sample'?'内置实测快照':'刚完成的本机回放')+' · '+names[data.plan]+' · '+new Date(data.completed).toLocaleString();
+ $('gate').textContent=data.gate?'未发现新增退步':'存在回归告警，请复核';
+ $('gate').style.color=data.gate?'#09655b':'#a14619';
+ $('stats').replaceChildren();
+ for(const [name,v] of [['配对题目',data.rows.length],['流程执行',data.runs],['较旧版改善',s.improved],['检索退步',s.regressions],['释义退步',data.checks.filter(r=>r.regressed).length],['大模型调用',data.model_calls]]){
+  const item=mk('div','');item.append(mk('small',name),mk('div',v,'kpi'));$('stats').append(item);
+ }
+ $('bars').replaceChildren();
+ for(const [k,v] of Object.entries(modes)){
+  const a=s.scores[k],bar=mk('div','','bar'),rail=mk('div','','rail'),fill=mk('div','','fill');
+  fill.style.width=(100*a.found/a.n)+'%';rail.append(fill);bar.append(mk('span',v),rail,mk('b',a.found+'/'+a.n));$('bars').append(bar);
+ }
+ $('recovery').textContent='复合题触发 '+s.followups+' 次事项补查，较仅初检多找全 '+s.recovered+' 题。当前流程耗时 P50 / P95 为 '+s.scores.current.p50+' / '+s.scores.current.p95+' ms。';
+ $('groups').replaceChildren();
+ for(const [k,v] of Object.entries(s.groups)){
+  const item=mk('div','','row');item.style.marginBottom='9px';
+  item.append(mk('span',groupNames[k]),mk('b',v.previous+'/'+v.n+'　→　'+v.passed+'/'+v.n));$('groups').append(item);
+ }
+ selected=0;$('query').value='';$('filters').replaceChildren();
+ filters.forEach(([label,fn],i)=>{
+  const btn=mk('button',label+' '+data.rows.filter(fn).length);btn.setAttribute('aria-pressed',String(i===0));
+  btn.onclick=()=>{selected=i;[...$('filters').children].forEach((el,n)=>el.setAttribute('aria-pressed',String(i===n)));renderList()};
+  $('filters').append(btn);
+ });
+ renderList();
+ const m=data.checks.length;
+ $('rules').textContent='错句拦截 '+(m-data.checks.filter(r=>r.miss).length)+' / '+m+'　·　正常句保留 '+(m-data.checks.filter(r=>r.false_reject).length)+' / '+m;
+ $('mistakes').replaceChildren();$('mistakes').hidden=true;$('showRules').textContent='查看误判 '+misses.length;
+ for(const p of misses){
+  const d=mk('details',''),b=mk('div','','detail');
+  d.append(mk('summary',p.id+'　'+p.category+'　'+(p.miss?'漏拦 ':'')+(p.false_reject?'误拦 ':'')+(p.regressed?'新增':'')));
+  detail(b,'原句',p.quote);detail(b,'正常改写',p.faithful);detail(b,'篡改句',p.distorted);
+  if(p.false_reject)detail(b,'误拦原因',p.faithful_rejection);
+  d.append(b);$('mistakes').append(d);
+ }
+ $('meta').replaceChildren();
+ detail($('meta'),'冻结基线',data.version+'。普通检索关闭专题，分项初检关闭补查，当前方案按缺口补查。三组使用同一版本的 BM25 + BGE。');
+ detail($('meta'),'回归规则','对比两个版本，原本通过的题失败、丢失已有目标、预期专题识别退步、额外引用增多，或原本正确的释义判断出错，都会告警。额外引用需人工判断相关性。');
+ detail($('meta'),'边界','本地自编回归题，包含已调试的口语样本。标准页只记录定位，未测业务准确性。毫秒数为预热后单次流程耗时，非并发压测。');
+ for(const [k,v] of Object.entries({...data.fingerprint,...data.datasets}))detail($('meta'),k,v);
+ $('sample').setAttribute('aria-pressed',String(source==='sample'));
+ $('latest').setAttribute('aria-pressed',String(source==='live'));
+}
+async function show(sample){
+ const id=++version;
+ try{const r=await api('result'+(sample?'?sample=true':''));if(version===id){data=r.data;draw(r.source);if(r.source==='live')liveTime=data.completed}}
+ catch(e){$('err').textContent=e.message}
+}
+function busy(on){
+ $('start').disabled=on;$('stop').hidden=!on;$('plan').disabled=on;$('progress').hidden=!on;
+}
+async function poll(){
+ clearTimeout(timer);
+ try{
+  const s=await api('status');$('latest').disabled=!s.latest;busy(s.state==='running');
+  if(s.state==='running'){
+   $('state').textContent=s.total?'正在回放　'+modes[s.mode]+' · '+s.case+'　'+s.done+' / '+s.total:'正在加载本地检索模型…';
+   if(s.total){$('progress').max=s.total;$('progress').value=s.done}else $('progress').removeAttribute('value');
+   timer=setTimeout(poll,850)
+  }else{
+   $('state').textContent=({cancelled:'本轮已停止，保留上次完成结果。',timeout:'运行超时，本轮已停止。',finished:'回放完成。',failed:s.message})[s.state]||'';
+   if(s.latest&&s.latest!==liveTime)await show(false);
+  }
+ }catch(e){busy(false);$('err').textContent=e.message}
+}
+$('start').onclick=async()=>{busy(true);$('err').textContent='';try{await api('start',{plan:$('plan').value})}catch(e){$('err').textContent=e.message}await poll()};
+$('stop').onclick=async()=>{try{await api('stop',{})}catch(e){$('err').textContent=e.message}await poll()};
+$('sample').onclick=()=>show(true);$('latest').onclick=()=>show(false);$('query').oninput=renderList;
+$('showRules').onclick=()=>{$('mistakes').hidden=!$('mistakes').hidden;$('showRules').textContent=$('mistakes').hidden?'查看误判':'收起误判'};
+$('download').onclick=()=>{const a=mk('a','');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='safety-eval-'+data.plan+'-'+data.completed.slice(0,19).replaceAll(':','-')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+show(false).then(poll);
+</script></body></html>

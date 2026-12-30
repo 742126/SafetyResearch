@@ -1,0 +1,15 @@
+{"id": "T01", "group": "complex", "industry": "化工", "question": "化工企业的危化品库房：收发登记、场所标牌，各查什么？", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [42, 43]}
+{"id": "T02", "group": "complex", "industry": "化工", "question": "仓储危险化学品涉及通信、报警以及安全评价，想看对应原文", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [38, 39]}
+{"id": "T03", "group": "complex", "industry": "化工", "question": "危化品仓库，放哪儿、进出记录、怎么做标识都要核对", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [41, 42, 43]}
+{"id": "T04", "group": "complex", "industry": "工贸", "question": "承包单位到工贸企业做有限空间作业，培训、监护与发包管理分别谁负责", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [8, 9, 15]}
+{"id": "T05", "group": "complex", "industry": "工贸", "question": "有限空间已建台帐，还要看谁签字，谁在现场监护", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [6, 7, 15]}
+{"id": "T06", "group": "complex", "industry": "工贸", "question": "工贸企业有限空间检查，入口要不要标识？处置方案和人员教育也一并查下", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [11, 10, 9]}
+{"id": "T07", "group": "complex", "industry": "工贸", "question": "工贸车间粉尘涉爆，积尘清理、劳动防护及应急演练要核对哪些法规", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [18, 9, 10]}
+{"id": "T08", "group": "complex", "industry": "工贸", "question": "粉尘防爆核查，打算先查修理除尘系统和扫灰的记录", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [19, 18]}
+{"id": "T09", "group": "complex", "industry": "工贸", "question": "工贸粉尘防爆，岗位教育、危险因素辨识、隐患排查这三方面依据是什么", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [8, 11, 12]}
+{"id": "T10", "group": "complex", "industry": "通用", "question": "生产经营单位应急预案，演练多久一次，演完怎样评估，什么情况要修编", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [33, 34, 36]}
+{"id": "T11", "group": "complex", "industry": "通用", "question": "关于应急预案，预案评估和演练效果评估的规定各是哪条", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [35, 34]}
+{"id": "T12", "group": "complex", "industry": "通用", "question": "企业应急预案，员工教育与预案修订有什么依据", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [31, 36]}
+{"id": "T13", "group": "complex", "industry": "通用", "question": "企业安全员、主要负责人的工作内容是否一样", "as_of": "2026-12-01", "title": "安全生产法", "targets": [21, 25]}
+{"id": "T14", "group": "complex", "industry": "通用", "question": "企业招了新人，岗前教育和劳动防护用品分别依据哪些规定", "as_of": "2026-12-01", "title": "安全生产法", "targets": [28, 45]}
+{"id": "T15", "group": "complex", "industry": "通用", "question": "工人遇到瞎指挥能拒绝吗？发现隐患找谁说？", "as_of": "2026-12-01", "title": "安全生产法", "targets": [54, 59]}

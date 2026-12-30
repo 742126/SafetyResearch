@@ -1,0 +1,282 @@
+[
+  {
+    "source_id": "SRC-01",
+    "type": "法律",
+    "title": "中华人民共和国安全生产法",
+    "scope": "通用",
+    "url": "https://www.mem.gov.cn/fw/flfgbz/fg/202107/t20210716_416558.shtml",
+    "effective_date": "2021-09-01",
+    "note": "2021年修正",
+    "usage": "核对第四十一条。日期指 2021 年修改内容的生效日期。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "全部",
+    "terms": [
+      "安全生产法",
+      "双重预防",
+      "风险分级",
+      "隐患排查",
+      "安全生产责任",
+      "安全培训",
+      "安全教育"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-02",
+    "type": "法律",
+    "title": "中华人民共和国危险化学品安全法",
+    "scope": "危险化学品",
+    "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2026/art_4e160e51cc134696a183a5f531f097e5.html",
+    "effective_date": "2026-05-01",
+    "note": null,
+    "usage": "先读第二条、第五条和第一百二十七条。确认主体、适用业务与日期。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "化工",
+    "terms": [
+      "危险化学品安全法",
+      "危化品",
+      "危险化学品",
+      "双重预防",
+      "化工企业"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-03",
+    "type": "部门规章",
+    "title": "工贸企业有限空间作业安全规定（应急管理部令第13号）",
+    "scope": "工贸",
+    "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202312/t20231208_471426.shtml",
+    "effective_date": "2024-01-01",
+    "note": null,
+    "usage": "第二条核对适用范围，第二十二条核对旧规废止。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "工贸",
+    "terms": [
+      "有限空间",
+      "受限空间",
+      "污水池",
+      "进罐",
+      "清罐",
+      "13号令"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-04",
+    "type": "部门规章",
+    "title": "工贸企业重大事故隐患判定标准（应急管理部令第10号）",
+    "scope": "工贸",
+    "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/gz11/202305/t20230523_451578.shtml",
+    "effective_date": "2023-05-15",
+    "note": null,
+    "usage": "按行业分组，核查事实是否齐全。标题含“标准”，来源类别仍是部门规章。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "工贸",
+    "terms": [
+      "重大隐患",
+      "重大事故隐患",
+      "隐患判定",
+      "10号令"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-05",
+    "type": "强制性国家标准",
+    "title": "GB 46768-2025 有限空间作业安全技术规范",
+    "scope": "有限空间",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=C26BA1B610497F860D280ACF929D3F7D",
+    "effective_date": "2026-05-01",
+    "note": null,
+    "usage": "先核对范围和排除项。对同一场景设实施前、实施后两个基准日。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "工贸",
+    "terms": [
+      "有限空间",
+      "受限空间",
+      "污水池",
+      "进罐",
+      "清罐"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-06",
+    "type": "强制性国家标准",
+    "title": "GB 30871-2022 危险化学品企业特殊作业安全规范",
+    "scope": "化工与危化品",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=561B95121C30853A6B45CA9471F39239",
+    "effective_date": "2022-10-01",
+    "note": null,
+    "usage": "查范围和受限空间作业章节，不能沿用演示语料中的条号。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "化工",
+    "terms": [
+      "特殊作业",
+      "受限空间",
+      "有限空间",
+      "清罐",
+      "进罐",
+      "动火",
+      "储罐"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-07",
+    "type": "行业标准",
+    "title": "AQ 3067-2026 化工和危险化学品生产经营企业重大生产安全事故隐患判定准则",
+    "scope": "化工与危化品",
+    "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202603/W020260325378572085795.pdf",
+    "effective_date": "2026-09-30",
+    "note": null,
+    "usage": "应急管理部公开 PDF。先核对第1章，再看第5.6节。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "化工",
+    "terms": [
+      "重大隐患",
+      "重大事故隐患",
+      "重大生产安全事故隐患",
+      "隐患判定"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-08",
+    "type": "推荐性国家标准",
+    "title": "GB/T 13861-2022 生产过程危险和有害因素分类与代码",
+    "scope": "通用",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=BCBA1F97621C11B4B5A6C10783C93DB1",
+    "effective_date": "2022-10-01",
+    "note": null,
+    "usage": "用于危险有害因素分类。与事故原因标签分开。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "全部",
+    "terms": [
+      "危险有害因素",
+      "有害因素",
+      "危险因素",
+      "危险源辨识",
+      "危险源分类"
+    ],
+    "kind": "document"
+  },
+  {
+    "source_id": "SRC-09",
+    "type": "历史国家标准",
+    "title": "GB 30871-2014 化学品生产单位特殊作业安全规范",
+    "scope": "化工与危化品",
+    "url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=23EEBB3DBF398BB9A24F6C150CA98A5B",
+    "effective_date": null,
+    "note": "已废止",
+    "usage": "仅作历史版本线索，本目录未覆盖完整历史沿革。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "化工",
+    "terms": [
+      "特殊作业",
+      "受限空间",
+      "有限空间",
+      "清罐",
+      "进罐",
+      "动火",
+      "储罐"
+    ],
+    "kind": "retired"
+  },
+  {
+    "source_id": "SRC-10",
+    "type": "事故调查",
+    "title": "上海赛科石油化工“11·26”中毒和窒息死亡事故调查报告批复",
+    "scope": "化工",
+    "url": "https://yjglj.sh.gov.cn/xxgk/zfxxgk/zcwj/sgdcbg/20190228/0037-32389.html",
+    "effective_date": null,
+    "note": "历史案例",
+    "usage": "按经过、原因、整改建议分段。保留事故日期，去除个人信息。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "化工",
+    "terms": [
+      "赛科",
+      "中毒",
+      "窒息",
+      "事故案例",
+      "受限空间",
+      "进罐",
+      "清罐"
+    ],
+    "kind": "reference"
+  },
+  {
+    "source_id": "SRC-11",
+    "type": "事故案例",
+    "title": "工贸企业有限空间作业较大事故典型案例",
+    "scope": "工贸",
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202312/t20231212_471660.shtml",
+    "effective_date": null,
+    "note": "2023年发布",
+    "usage": "按单起事故拆分，避免多起事故混成一条结论。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "工贸",
+    "terms": [
+      "事故案例",
+      "有限空间",
+      "受限空间",
+      "进罐",
+      "污水池"
+    ],
+    "kind": "reference"
+  },
+  {
+    "source_id": "SRC-12",
+    "type": "执法案例",
+    "title": "应急管理部公布一批工贸企业有限空间作业行政处罚典型案例",
+    "scope": "工贸",
+    "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202409/t20240911_500843.shtml",
+    "effective_date": null,
+    "note": "2024年发布",
+    "usage": "提取观察事实、引用依据和处理结果，不能取代法规原文。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "工贸",
+    "terms": [
+      "行政处罚",
+      "执法",
+      "有限空间",
+      "受限空间",
+      "污水池"
+    ],
+    "kind": "reference"
+  },
+  {
+    "source_id": "SRC-13",
+    "type": "编制指南",
+    "title": "生产安全事故技术原因与管理原因调查报告编制指南（两份附件）",
+    "scope": "通用",
+    "url": "https://www.mem.gov.cn/gk/zfxxgkpt/fdzdgknr/202512/t20251222_589644.shtml",
+    "effective_date": null,
+    "note": "2025年发布",
+    "usage": "对照区分技术原因和管理原因，可用于评估报告结构。",
+    "metadata_only": true,
+    "eligible_as_evidence": false,
+    "profile": "全部",
+    "terms": [
+      "管理原因",
+      "技术原因",
+      "事故调查报告",
+      "事故分析",
+      "调查报告编制"
+    ],
+    "kind": "reference"
+  }
+]

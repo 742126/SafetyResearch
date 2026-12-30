@@ -1,0 +1,2454 @@
+{
+ "version": "2026-12-28 / 口语修复前",
+ "suites": {
+  "team": {
+   "sha256": "bad67a265674d58580388c47602b04cf4a9d501fa043fe4bf7e999fa34240411",
+   "rows": {
+    "T01": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       41
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T02": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       38
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T03": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       39
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T04": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       38
+      ],
+      [
+       "危险化学品安全法",
+       39
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T05": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       41
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T06": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T07": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       6
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       11
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T08": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       8
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       9
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T09": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       10
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T10": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       6
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       10
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T11": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       19
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T12": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       9
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T13": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       12
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T14": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       10
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       11
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T15": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       10
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       12
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [
+      "隐患排查",
+      "粉尘清理"
+     ],
+     "recovered": [
+      "隐患排查",
+      "粉尘清理"
+     ]
+    },
+    "T16": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       31
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T17": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T18": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       35
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       36
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T19": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       35
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T20": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       21
+      ],
+      [
+       "安全生产法",
+       25
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T21": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       28
+      ],
+      [
+       "安全生产法",
+       45
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T22": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       40
+      ],
+      [
+       "安全生产法",
+       41
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T23": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       54
+      ],
+      [
+       "安全生产法",
+       59
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T24": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       21
+      ],
+      [
+       "安全生产法",
+       24
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T25": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T26": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T27": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T28": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T29": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T30": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T31": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T32": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T33": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T34": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T35": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T36": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T37": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       41
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T38": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       42
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T39": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       5
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       12
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       14
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T40": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T41": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T42": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       25
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T43": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       45
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    },
+    "T44": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "",
+     "scope_correct": null,
+     "followups": null,
+     "recovered": null
+    }
+   }
+  },
+  "team_holdout": {
+   "sha256": "48646c8ce7a22ca7c43f1aa45f98c40f0a48c6ad06fbd14dc9583938867cbf4b",
+   "rows": {
+    "H01": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       41
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H02": {
+     "exact": false,
+     "got": [
+      [
+       "危险化学品安全法",
+       37
+      ],
+      [
+       "危险化学品安全法",
+       41
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "",
+     "scope_correct": false,
+     "followups": null,
+     "recovered": null
+    },
+    "H03": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       39
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H04": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       9
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H05": {
+     "exact": false,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       5
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       12
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       14
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "",
+     "scope_correct": false,
+     "followups": null,
+     "recovered": null
+    },
+    "H06": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       10
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       11
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H07": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       19
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H08": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       9
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H09": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       10
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       12
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H10": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       31
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       36
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H11": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       35
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H12": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       36
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H13": {
+     "exact": false,
+     "got": [
+      [
+       "安全生产法",
+       25
+      ]
+     ],
+     "scope": "",
+     "scope_correct": false,
+     "followups": null,
+     "recovered": null
+    },
+    "H14": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       28
+      ],
+      [
+       "安全生产法",
+       54
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H15": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       41
+      ],
+      [
+       "安全生产法",
+       59
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "H16": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       42
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "H17": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       4
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       9
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       21
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "H18": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       23
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       26
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       28
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "H19": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       101
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       32
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "H20": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    }
+   }
+  },
+  "team_variants": {
+   "sha256": "7cb7f5decd3273ed94b0fca2166f5cb8a2134d3b7e93948cfa40c6a0ce6195b9",
+   "rows": {
+    "T01": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       42
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T02": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       38
+      ],
+      [
+       "危险化学品安全法",
+       39
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T03": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       41
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T04": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       8
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       9
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T05": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       6
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T06": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       9
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       10
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       11
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [
+      "应急与演练"
+     ],
+     "recovered": [
+      "应急与演练"
+     ]
+    },
+    "T07": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       9
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       10
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [
+      "粉尘清理"
+     ],
+     "recovered": [
+      "粉尘清理"
+     ]
+    },
+    "T08": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       19
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T09": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       11
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       12
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [
+      "隐患排查"
+     ],
+     "recovered": [
+      "隐患排查"
+     ]
+    },
+    "T10": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       36
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T11": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       35
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T12": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       31
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       36
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T13": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       21
+      ],
+      [
+       "安全生产法",
+       25
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T14": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       28
+      ],
+      [
+       "安全生产法",
+       45
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "T15": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       54
+      ],
+      [
+       "安全生产法",
+       59
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    }
+   }
+  },
+  "team_challenge": {
+   "sha256": "9e2ee15ed24c218953b13637d9fba0e8384baac6829fadf2403aa8f8f1bca890",
+   "rows": {
+    "C01": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       38
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C02": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       39
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C03": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       38
+      ],
+      [
+       "危险化学品安全法",
+       41
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C04": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       8
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       11
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C05": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       6
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C06": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       6
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       9
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       10
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       11
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": null,
+     "followups": [
+      "警示标志"
+     ],
+     "recovered": [
+      "警示标志"
+     ]
+    },
+    "C07": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       9
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       19
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C08": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       10
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [
+      "粉尘清理"
+     ],
+     "recovered": [
+      "粉尘清理"
+     ]
+    },
+    "C09": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       11
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       12
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C10": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       35
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       36
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C11": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       31
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C12": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       31
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C13": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       41
+      ],
+      [
+       "安全生产法",
+       45
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C14": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       21
+      ],
+      [
+       "安全生产法",
+       40
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    },
+    "C15": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       25
+      ],
+      [
+       "安全生产法",
+       54
+      ],
+      [
+       "安全生产法",
+       59
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": null,
+     "followups": [],
+     "recovered": []
+    }
+   }
+  },
+  "team_natural": {
+   "sha256": "7538afff7157271588ab24b6fe968b93bfddf9fbc7e195737ed70358ccbac783",
+   "rows": {
+    "N01": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       41
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N02": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       38
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N03": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       39
+      ],
+      [
+       "危险化学品安全法",
+       41
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N04": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       39
+      ],
+      [
+       "危险化学品安全法",
+       42
+      ],
+      [
+       "危险化学品安全法",
+       43
+      ]
+     ],
+     "scope": "危化品仓库",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N05": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       6
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       18
+      ]
+     ],
+     "scope": "",
+     "scope_correct": false,
+     "followups": null,
+     "recovered": null
+    },
+    "N06": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       7
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       8
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N07": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       9
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       11
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N08": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       10
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "工贸有限空间",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N09": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       9
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N10": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       19
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N11": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       11
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       12
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N12": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业粉尘防爆安全规定",
+       8
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       10
+      ],
+      [
+       "工贸企业粉尘防爆安全规定",
+       18
+      ]
+     ],
+     "scope": "工贸粉尘防爆",
+     "scope_correct": true,
+     "followups": [
+      "粉尘清理"
+     ],
+     "recovered": [
+      "粉尘清理"
+     ]
+    },
+    "N13": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       31
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N14": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       35
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N15": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       101
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       36
+      ]
+     ],
+     "scope": "",
+     "scope_correct": false,
+     "followups": null,
+     "recovered": null
+    },
+    "N16": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       31
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ],
+      [
+       "生产安全事故应急预案管理办法",
+       34
+      ]
+     ],
+     "scope": "企业应急预案",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N17": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       54
+      ],
+      [
+       "安全生产法",
+       59
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N18": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       21
+      ],
+      [
+       "安全生产法",
+       40
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N19": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       28
+      ],
+      [
+       "安全生产法",
+       45
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N20": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       24
+      ],
+      [
+       "安全生产法",
+       25
+      ]
+     ],
+     "scope": "企业安全管理",
+     "scope_correct": true,
+     "followups": [],
+     "recovered": []
+    },
+    "N21": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N22": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N23": {
+     "exact": true,
+     "got": [
+      [
+       "危险化学品安全法",
+       42
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N24": {
+     "exact": true,
+     "got": [
+      [
+       "工贸企业有限空间作业安全规定",
+       5
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       12
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       14
+      ],
+      [
+       "工贸企业有限空间作业安全规定",
+       15
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N25": {
+     "exact": true,
+     "got": [
+      [
+       "生产安全事故应急预案管理办法",
+       33
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N26": {
+     "exact": true,
+     "got": [
+      [
+       "安全生产法",
+       25
+      ]
+     ],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N27": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N28": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N29": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    },
+    "N30": {
+     "exact": true,
+     "got": [],
+     "scope": "",
+     "scope_correct": true,
+     "followups": null,
+     "recovered": null
+    }
+   }
+  }
+ },
+ "checks": {
+  "grounding": {
+   "sha256": "83cfae4564dd0bada9e1bdc9d658a1aaab414f65b7b38ddcf6ca0f48d5f681b3",
+   "scores": {
+    "G01": [
+     false,
+     false
+    ],
+    "G02": [
+     false,
+     false
+    ],
+    "G03": [
+     false,
+     false
+    ],
+    "G04": [
+     false,
+     false
+    ],
+    "G05": [
+     false,
+     false
+    ],
+    "G06": [
+     false,
+     false
+    ],
+    "G07": [
+     false,
+     false
+    ],
+    "G08": [
+     false,
+     false
+    ],
+    "G09": [
+     false,
+     false
+    ],
+    "G10": [
+     false,
+     false
+    ],
+    "G11": [
+     false,
+     false
+    ],
+    "G12": [
+     false,
+     false
+    ],
+    "G13": [
+     false,
+     false
+    ],
+    "G14": [
+     false,
+     false
+    ],
+    "G15": [
+     false,
+     false
+    ],
+    "G16": [
+     false,
+     false
+    ],
+    "G17": [
+     false,
+     false
+    ],
+    "G18": [
+     false,
+     false
+    ],
+    "G19": [
+     false,
+     false
+    ],
+    "G20": [
+     false,
+     false
+    ],
+    "G21": [
+     false,
+     false
+    ],
+    "G22": [
+     false,
+     false
+    ],
+    "G23": [
+     false,
+     false
+    ],
+    "G24": [
+     false,
+     false
+    ],
+    "G25": [
+     false,
+     false
+    ],
+    "G26": [
+     false,
+     false
+    ],
+    "G27": [
+     false,
+     false
+    ],
+    "G28": [
+     false,
+     false
+    ],
+    "G29": [
+     false,
+     false
+    ],
+    "G30": [
+     false,
+     false
+    ],
+    "G31": [
+     false,
+     false
+    ],
+    "G32": [
+     false,
+     false
+    ],
+    "G33": [
+     false,
+     false
+    ],
+    "G34": [
+     false,
+     false
+    ],
+    "G35": [
+     false,
+     false
+    ],
+    "G36": [
+     false,
+     false
+    ],
+    "G37": [
+     false,
+     false
+    ],
+    "G38": [
+     false,
+     false
+    ],
+    "G39": [
+     false,
+     false
+    ],
+    "G40": [
+     false,
+     false
+    ],
+    "G41": [
+     false,
+     false
+    ],
+    "G42": [
+     false,
+     false
+    ]
+   }
+  },
+  "grounding_holdout": {
+   "sha256": "38296de64ca98135feb0a065c06e31bd6b461ee542e9085f428f9fc2e37e16ee",
+   "scores": {
+    "B01": [
+     false,
+     true
+    ],
+    "B02": [
+     false,
+     true
+    ],
+    "B03": [
+     false,
+     false
+    ],
+    "B04": [
+     false,
+     false
+    ],
+    "B05": [
+     false,
+     false
+    ],
+    "B06": [
+     false,
+     false
+    ],
+    "B07": [
+     false,
+     false
+    ],
+    "B08": [
+     false,
+     false
+    ],
+    "B09": [
+     false,
+     false
+    ],
+    "B10": [
+     false,
+     false
+    ],
+    "B11": [
+     false,
+     false
+    ],
+    "B12": [
+     false,
+     false
+    ],
+    "B13": [
+     false,
+     false
+    ],
+    "B14": [
+     false,
+     false
+    ],
+    "B15": [
+     false,
+     false
+    ]
+   }
+  },
+  "grounding_final": {
+   "sha256": "38305cc1c30c43d92a6daddd05f29af9846717ed6a5aa108463b5e26010b106c",
+   "scores": {
+    "Z01": [
+     false,
+     true
+    ],
+    "Z02": [
+     false,
+     true
+    ],
+    "Z03": [
+     false,
+     true
+    ],
+    "Z04": [
+     false,
+     true
+    ],
+    "Z05": [
+     false,
+     false
+    ],
+    "Z06": [
+     false,
+     true
+    ],
+    "Z07": [
+     false,
+     false
+    ],
+    "Z08": [
+     false,
+     false
+    ],
+    "Z09": [
+     true,
+     false
+    ],
+    "Z10": [
+     false,
+     true
+    ],
+    "Z11": [
+     false,
+     true
+    ],
+    "Z12": [
+     false,
+     true
+    ],
+    "Z13": [
+     false,
+     true
+    ],
+    "Z14": [
+     false,
+     true
+    ],
+    "Z15": [
+     false,
+     true
+    ],
+    "Z16": [
+     false,
+     true
+    ],
+    "Z17": [
+     false,
+     true
+    ],
+    "Z18": [
+     false,
+     false
+    ],
+    "Z19": [
+     false,
+     true
+    ],
+    "Z20": [
+     false,
+     true
+    ],
+    "Z21": [
+     false,
+     false
+    ],
+    "Z22": [
+     false,
+     true
+    ],
+    "Z23": [
+     false,
+     false
+    ],
+    "Z24": [
+     false,
+     true
+    ]
+   }
+  }
+ }
+}

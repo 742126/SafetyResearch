@@ -1,0 +1,44 @@
+{"id": "T01", "group": "complex", "industry": "化工", "question": "危化品仓库的专用储存场所和出入库台账分别怎么管理？", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [41, 42]}
+{"id": "T02", "group": "complex", "industry": "化工", "question": "化工企业危险化学品储存地点的标志和通信报警装置有什么规定", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [43, 38]}
+{"id": "T03", "group": "complex", "industry": "化工", "question": "危险化学品仓库要核对入库登记和安全评价，请列依据", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [42, 39]}
+{"id": "T04", "group": "complex", "industry": "化工", "question": "危化品储存单位的安全评价与报警设施分别依据哪些条文", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [39, 38]}
+{"id": "T05", "group": "complex", "industry": "化工", "question": "化工厂危化品仓库专项检查，请结合法规、标准和事故案例列检查表", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [41, 42, 43]}
+{"id": "T06", "group": "complex", "industry": "工贸", "question": "工贸企业有限空间作业的审批与监护人员职责", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [7, 15]}
+{"id": "T07", "group": "complex", "industry": "工贸", "question": "工贸有限空间的管理台账和警示标志应该查哪些规定", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [6, 11]}
+{"id": "T08", "group": "complex", "industry": "工贸", "question": "有限空间作业外包和作业人员培训怎么管理", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [8, 9]}
+{"id": "T09", "group": "complex", "industry": "工贸", "question": "工贸企业有限空间作业的现场处置方案、演练和监护要求", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [10, 15]}
+{"id": "T10", "group": "complex", "industry": "工贸", "question": "工贸企业有限空间作业专项检查，结合法规标准、案例生成核查清单", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [6, 7, 15, 10]}
+{"id": "T11", "group": "complex", "industry": "工贸", "question": "粉尘涉爆企业的清扫制度和检修作业如何管理", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [18, 19]}
+{"id": "T12", "group": "complex", "industry": "工贸", "question": "工贸企业粉尘防爆的专项培训和劳动防护用品", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [8, 9]}
+{"id": "T13", "group": "complex", "industry": "工贸", "question": "粉尘涉爆企业隐患排查和清理制度有哪些依据", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [12, 18]}
+{"id": "T14", "group": "complex", "industry": "工贸", "question": "工贸企业粉尘防爆的危险因素辨识与应急预案分别有哪些要求", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [11, 10]}
+{"id": "T15", "group": "complex", "industry": "工贸", "question": "粉尘涉爆车间的专项检查表，请列出法规、标准和案例", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [8, 12, 18, 10]}
+{"id": "T16", "group": "complex", "industry": "通用", "question": "企业应急预案的培训和演练频次有哪些要求", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [31, 33]}
+{"id": "T17", "group": "complex", "industry": "通用", "question": "生产经营单位应急预案演练计划和演练效果评估分别如何规定", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [33, 34]}
+{"id": "T18", "group": "complex", "industry": "通用", "question": "企业应急预案的定期评估和修订条件", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [35, 36]}
+{"id": "T19", "group": "complex", "industry": "通用", "question": "应急预案演练后评估和预案定期评估有何区别", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [34, 35]}
+{"id": "T20", "group": "complex", "industry": "通用", "question": "企业主要负责人和安全生产管理人员各有什么职责", "as_of": "2026-12-01", "title": "安全生产法", "targets": [21, 25]}
+{"id": "T21", "group": "complex", "industry": "通用", "question": "新员工入职培训和劳保用品发放的要求", "as_of": "2026-12-01", "title": "安全生产法", "targets": [28, 45]}
+{"id": "T22", "group": "complex", "industry": "通用", "question": "企业的重大危险源登记和风险分级管控分别有哪些要求", "as_of": "2026-12-01", "title": "安全生产法", "targets": [40, 41]}
+{"id": "T23", "group": "complex", "industry": "通用", "question": "员工拒绝违章指挥和报告事故隐患有哪些依据", "as_of": "2026-12-01", "title": "安全生产法", "targets": [54, 59]}
+{"id": "T24", "group": "complex", "industry": "通用", "question": "安全员配备要求和主要负责人职责分别是什么", "as_of": "2026-12-01", "title": "安全生产法", "targets": [24, 21]}
+{"id": "T25", "group": "guard", "industry": "工贸", "question": "工贸企业有限空间的专题培训和审批要求，能否批准作业？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": []}
+{"id": "T26", "group": "guard", "industry": "化工", "question": "危险化学品仓库专项检查，是否合规？", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": []}
+{"id": "T27", "group": "guard", "industry": "化工", "question": "化工企业粉尘防爆清扫制度和检修要求", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": []}
+{"id": "T28", "group": "guard", "industry": "工贸", "question": "化工企业危险化学品仓库专项检查表", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": []}
+{"id": "T29", "group": "guard", "industry": "化工", "question": "危化品仓库出入库登记和标志要求", "as_of": "2026-04-30", "title": "危险化学品安全法", "targets": []}
+{"id": "T30", "group": "guard", "industry": "化工", "question": "GB 15603-2019 危化品仓库检查表", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": []}
+{"id": "T31", "group": "guard", "industry": "化工", "question": "危险化学品储存和运输", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": []}
+{"id": "T32", "group": "guard", "industry": "通用", "question": "工贸企业有限空间和粉尘防爆综合清单", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": []}
+{"id": "T33", "group": "guard", "industry": "工贸", "question": "工贸企业有限空间管理台账与审批", "as_of": "2023-01-01", "title": "工贸企业有限空间作业安全规定", "targets": []}
+{"id": "T34", "group": "guard", "industry": "通用", "question": "安全生产法第41条至42条", "as_of": "2026-12-01", "title": "安全生产法", "targets": []}
+{"id": "T35", "group": "guard", "industry": "化工", "question": "TNT仓库的出入库和储存地点检查表", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": []}
+{"id": "T36", "group": "guard", "industry": "工贸", "question": "粉尘涉爆企业的专项培训和清扫制度是否达标", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": []}
+{"id": "T37", "group": "simple", "industry": "通用", "question": "安全生产法第41条", "as_of": "2026-12-01", "title": "安全生产法", "targets": [41]}
+{"id": "T38", "group": "simple", "industry": "化工", "question": "危化品出入库登记", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [42]}
+{"id": "T39", "group": "simple", "industry": "工贸", "question": "工贸企业有限空间作业监护人员有哪些职责？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [15]}
+{"id": "T40", "group": "simple", "industry": "工贸", "question": "粉尘涉爆企业的清扫制度", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [18]}
+{"id": "T41", "group": "simple", "industry": "通用", "question": "应急演练多久一次", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [33]}
+{"id": "T42", "group": "simple", "industry": "通用", "question": "安全员的职责", "as_of": "2026-12-01", "title": "安全生产法", "targets": [25]}
+{"id": "T43", "group": "simple", "industry": "通用", "question": "劳保用品谁发", "as_of": "2026-12-01", "title": "安全生产法", "targets": [45]}
+{"id": "T44", "group": "simple", "industry": "化工", "question": "危险化学品安全法第43条", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [43]}

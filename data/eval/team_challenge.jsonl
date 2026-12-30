@@ -1,0 +1,15 @@
+{"id": "C01", "group": "complex", "industry": "化工", "question": "危险化学品仓库在迎检，麻烦把进货出货的台帐、警示牌以及报警系统对应的法条列出来。", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [42, 43, 38]}
+{"id": "C02", "group": "complex", "industry": "化工", "question": "危险化学品放在库房，多久找机构做一次安全评价？出入库还要留什么材料？", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [39, 42]}
+{"id": "C03", "group": "complex", "industry": "化工", "question": "仓库存危化品，专库和通信设施两块要查哪些原文", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [41, 38]}
+{"id": "C04", "group": "complex", "industry": "工贸", "question": "厂里要把有限空间作业交外协队，进场前的审批、外包管理和警示标牌分别查什么？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [7, 8, 11]}
+{"id": "C05", "group": "complex", "industry": "工贸", "question": "工贸厂区的有限空间名单谁管，作业时谁在旁边看着？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [6, 15]}
+{"id": "C06", "group": "complex", "industry": "工贸", "question": "有限空间年度复查，培训记录、应急演练、危险警示标识和台账有什么依据", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [9, 10, 11, 6]}
+{"id": "C07", "group": "complex", "industry": "工贸", "question": "请帮忙找工贸粉尘防爆条文，除尘设备维修和防护用品的依据放一起。", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [19, 9]}
+{"id": "C08", "group": "complex", "industry": "工贸", "question": "粉尘涉爆企业做内审，车间员工的培训、清理与应急预案查哪些规定", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [8, 18, 10]}
+{"id": "C09", "group": "complex", "industry": "工贸", "question": "工贸可燃粉尘的危险源辨识、隐患整改和清扫记录由哪些条款来管？", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [11, 12, 18]}
+{"id": "C10", "group": "complex", "industry": "通用", "question": "公司要更新应急预案，查下预案修订、组织演练和定期评估的依据", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [36, 33, 35]}
+{"id": "C11", "group": "complex", "industry": "通用", "question": "企业应急预案要给员工上课吗？演习完要留什么评估材料？", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [31, 34]}
+{"id": "C12", "group": "complex", "industry": "通用", "question": "年度计划要安排应急预案培训和演练后的评估报告，这两件事分别查哪一条", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [31, 34]}
+{"id": "C13", "group": "complex", "industry": "通用", "question": "工厂的风险分级管控和劳动防护用品发放各有哪些法定要求", "as_of": "2026-12-01", "title": "安全生产法", "targets": [41, 45]}
+{"id": "C14", "group": "complex", "industry": "通用", "question": "主要负责人要做哪些工作？重大危险源的监控和建档又是怎么规定的？", "as_of": "2026-12-01", "title": "安全生产法", "targets": [21, 40]}
+{"id": "C15", "group": "complex", "industry": "通用", "question": "公司安全生产管理人员的职责、员工报告事故隐患以及拒绝违章指挥的权利分别有什么依据", "as_of": "2026-12-01", "title": "安全生产法", "targets": [25, 59, 54]}

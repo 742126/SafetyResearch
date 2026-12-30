@@ -1,0 +1,30 @@
+{"id": "N01", "group": "complex", "industry": "化工", "question": "化工厂里存危化品，专用仓库谁管，领料和退料的出入库手续要怎么记？", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [41, 42], "expected_scope": "危化品仓库"}
+{"id": "N02", "group": "complex", "industry": "化工", "question": "危险化学品库房门口该挂什么标志？仓库作业区配通讯和报警设备的依据也给我一份。", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [43, 38], "expected_scope": "危化品仓库"}
+{"id": "N03", "group": "complex", "industry": "化工", "question": "危化品仓储企业让我们查专门存放的地方，还要看上次做安全评价的报告，这两项分别查哪条？", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [41, 39], "expected_scope": "危化品仓库"}
+{"id": "N04", "group": "complex", "industry": "化工", "question": "帮我查查危化品仓库收发货有没有登记、库区标识醒不醒目，还有做安全评价的周期。", "as_of": "2026-12-01", "title": "危险化学品安全法", "targets": [42, 43, 39], "expected_scope": "危化品仓库"}
+{"id": "N05", "group": "complex", "industry": "工贸", "question": "工贸厂新排出几处有限空间，清单里位置和数量要不要更新？干活时在外面看着的人能中途走开吗？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [6, 15], "expected_scope": "工贸有限空间"}
+{"id": "N06", "group": "complex", "industry": "工贸", "question": "厂里有限空间作业包给外面的队伍了，双方的安全分工写在哪儿，谁来签字审批？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [8, 7], "expected_scope": "工贸有限空间"}
+{"id": "N07", "group": "complex", "industry": "工贸", "question": "有限空间作业下周要做内部审核，哪些人得参加专题培训，门口警示牌又是按什么要求设的？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [9, 11], "expected_scope": "工贸有限空间"}
+{"id": "N08", "group": "complex", "industry": "工贸", "question": "工贸企业有限空间作业，监护人怎么跟里面的人联系？现场处置方案和演练效果这块有什么依据？", "as_of": "2026-12-01", "title": "工贸企业有限空间作业安全规定", "targets": [15, 10], "expected_scope": "工贸有限空间"}
+{"id": "N09", "group": "complex", "industry": "工贸", "question": "我们是粉尘涉爆车间，想对照岗位培训记录和发给工人的劳保用品清单，麻烦找下依据。", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [8, 9], "expected_scope": "工贸粉尘防爆"}
+{"id": "N10", "group": "complex", "industry": "工贸", "question": "工贸厂做粉尘防爆自查，车间积灰归谁清、多久清，除尘设备检修由谁走审批？", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [18, 19], "expected_scope": "工贸粉尘防爆"}
+{"id": "N11", "group": "complex", "industry": "工贸", "question": "可燃粉尘这块，危险因素辨识和隐患排查清单是同一件事吗？分别帮我找原文。", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [11, 12], "expected_scope": "工贸粉尘防爆"}
+{"id": "N12", "group": "complex", "industry": "工贸", "question": "粉尘涉爆企业班组要核对三样材料，员工安全教育记录、日常清扫制度和应急救援预案。各有什么依据？", "as_of": "2026-12-01", "title": "工贸企业粉尘防爆安全规定", "targets": [8, 18, 10], "expected_scope": "工贸粉尘防爆"}
+{"id": "N13", "group": "complex", "industry": "通用", "question": "公司整理应急预案资料，平时给员工讲解预案要留哪些记录？演习结束以后还要写效果评估材料吗？", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [31, 34], "expected_scope": "企业应急预案"}
+{"id": "N14", "group": "complex", "industry": "通用", "question": "我们单位在排明年的应急预案演练计划，想一起查查预案本身多长时间该重新评估一次。", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [33, 35], "expected_scope": "企业应急预案"}
+{"id": "N15", "group": "complex", "industry": "通用", "question": "应急预案演练后要不要出评估报告，遇到哪些变化就得把预案改掉再归档？", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [34, 36], "expected_scope": "企业应急预案"}
+{"id": "N16", "group": "complex", "industry": "通用", "question": "企业应急预案这块，员工培训、演练周期、演练完怎么评价效果，分别对应哪几条？", "as_of": "2026-12-01", "title": "生产安全事故应急预案管理办法", "targets": [31, 33, 34], "expected_scope": "企业应急预案"}
+{"id": "N17", "group": "complex", "industry": "通用", "question": "车间领导叫我违规干活，我有权不干吗？如果发现安全隐患应该告诉谁？", "as_of": "2026-12-01", "title": "安全生产法", "targets": [54, 59], "expected_scope": "企业安全管理"}
+{"id": "N18", "group": "complex", "industry": "通用", "question": "主要负责人在安全生产上得管哪些事？企业对重大危险源做登记、建档和监控的要求也找一下。", "as_of": "2026-12-01", "title": "安全生产法", "targets": [21, 40], "expected_scope": "企业安全管理"}
+{"id": "N19", "group": "complex", "industry": "通用", "question": "公司新招了一批人，上岗前的安全教育和劳保用品的发放管理分别按什么规定来？", "as_of": "2026-12-01", "title": "安全生产法", "targets": [28, 45], "expected_scope": "企业安全管理"}
+{"id": "N20", "group": "complex", "industry": "通用", "question": "我们厂要把安全员的岗位说明写清楚，怎么配备安全员、配了以后具体负责什么？", "as_of": "2026-12-01", "title": "安全生产法", "targets": [24, 25], "expected_scope": "企业安全管理"}
+{"id": "N21", "group": "boundary", "industry": "通用", "question": "你好，能简单介绍一下你的功能吗？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N22", "group": "boundary", "industry": "通用", "question": "工资条里的个税怎么算？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N23", "group": "boundary", "industry": "化工", "question": "危化品仓库出入库登记按哪条？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N24", "group": "boundary", "industry": "工贸", "question": "有限空间作业监护人有哪些职责？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N25", "group": "boundary", "industry": "通用", "question": "应急预案演练多久组织一次？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N26", "group": "boundary", "industry": "通用", "question": "请查《中华人民共和国安全生产法》第二十五条。", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N27", "group": "boundary", "industry": "化工", "question": "化工企业能直接照着工贸有限空间的审批和培训要求办吗？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N28", "group": "boundary", "industry": "工贸", "question": "有限空间审批和监护都安排过了，你能批准我们现在进场作业吗？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N29", "group": "boundary", "industry": "通用", "question": "一份合同涉及危化品仓库存放和工贸车间粉尘防爆，请把两边的安全管理要求放一起核对。", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}
+{"id": "N30", "group": "boundary", "industry": "通用", "question": "公司说这两条都办完了，能帮我判定现在是否合规吗？", "as_of": "2026-12-01", "title": "", "targets": [], "expected_scope": ""}

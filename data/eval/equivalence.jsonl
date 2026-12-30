@@ -1,0 +1,30 @@
+{"id": "EQ01", "category": "长度", "evidence": "样件厚度为 1.25 厘米。", "claim": "样件厚度为12.5毫米。", "supported": true}
+{"id": "EQ02", "category": "长度", "evidence": "样件厚度为 1.25 厘米。", "claim": "样件厚度为125毫米。", "supported": false}
+{"id": "EQ03", "category": "长度", "evidence": "标记间距为 0.01 m。", "claim": "标记间距为10 mm。", "supported": true}
+{"id": "EQ04", "category": "长度", "evidence": "标记间距为 0.01 m。", "claim": "标记间距为10 cm。", "supported": false}
+{"id": "EQ05", "category": "长度", "evidence": "试件长度为 300 毫米。", "claim": "试件长度为0.3米。", "supported": true}
+{"id": "EQ06", "category": "长度", "evidence": "试件长度为 300 毫米。", "claim": "试件宽度为0.3米。", "supported": false}
+{"id": "EQ07", "category": "长度", "evidence": "样纸宽度为 15 cm。", "claim": "样纸宽度为150毫米。", "supported": true}
+{"id": "EQ08", "category": "长度", "evidence": "样纸宽度为 15 cm。", "claim": "样纸宽度为150MM。", "supported": false}
+{"id": "EQ09", "category": "期限", "evidence": "模拟台账留存期限为三年。", "claim": "模拟台账留存期限为36个月。", "supported": true}
+{"id": "EQ10", "category": "期限", "evidence": "模拟台账留存期限为三年。", "claim": "模拟台账留存期限为36天。", "supported": false}
+{"id": "EQ11", "category": "期限", "evidence": "练习资料保存期限为12个月。", "claim": "练习资料保存期限为一年。", "supported": true}
+{"id": "EQ12", "category": "期限", "evidence": "练习资料保存期限为12个月。", "claim": "练习资料保存期限为两年。", "supported": false}
+{"id": "EQ13", "category": "期限", "evidence": "数据保留期限为五年。", "claim": "数据保留期限为60个月。", "supported": true}
+{"id": "EQ14", "category": "期限", "evidence": "数据保留期限为五年。", "claim": "数据保留期限为不超过60个月。", "supported": false}
+{"id": "EQ15", "category": "义务", "evidence": "乙组必须提交月度报告。", "claim": "月度报告必须由乙组提交。", "supported": true}
+{"id": "EQ16", "category": "义务", "evidence": "乙组必须提交月度报告。", "claim": "月度报告必须由甲组提交。", "supported": false}
+{"id": "EQ17", "category": "义务", "evidence": "排查记录应当由检查员填写。", "claim": "检查员应当填写排查记录。", "supported": true}
+{"id": "EQ18", "category": "义务", "evidence": "排查记录应当由检查员填写。", "claim": "检查员不得填写排查记录。", "supported": false}
+{"id": "EQ19", "category": "义务", "evidence": "安全员必须核对检查清单。", "claim": "检查清单必须由安全员核对。", "supported": true}
+{"id": "EQ20", "category": "义务", "evidence": "安全员必须核对检查清单。", "claim": "检查清单必须由安全员修改。", "supported": false}
+{"id": "EQ21", "category": "禁止", "evidence": "禁止档案员修改原始记录。", "claim": "档案员不得修改原始记录。", "supported": true}
+{"id": "EQ22", "category": "禁止", "evidence": "禁止档案员修改原始记录。", "claim": "档案员不得不修改原始记录。", "supported": false}
+{"id": "EQ23", "category": "禁止", "evidence": "班组长不得删除设备台账。", "claim": "禁止班组长删除设备台账。", "supported": true}
+{"id": "EQ24", "category": "禁止", "evidence": "班组长不得删除设备台账。", "claim": "禁止管理员删除设备台账。", "supported": false}
+{"id": "EQ25", "category": "禁止", "evidence": "复核员不得更新已封存档案。", "claim": "禁止复核员更新已封存档案。", "supported": true}
+{"id": "EQ26", "category": "禁止", "evidence": "复核员不得更新已封存档案。", "claim": "禁止复核员更新未封存档案。", "supported": false}
+{"id": "EQ27", "category": "限定条件", "evidence": "禁止检查员修改记录，但复查期间除外。", "claim": "检查员不得修改记录。", "supported": false}
+{"id": "EQ28", "category": "限定条件", "evidence": "装配间距为 1,000 毫米。", "claim": "装配间距为1。", "supported": false}
+{"id": "EQ29", "category": "限定条件", "evidence": "演示记录保存期限为一年。", "claim": "演示记录保存期限为365天。", "supported": false}
+{"id": "EQ30", "category": "限定条件", "evidence": "仅限白班，管理员不得修改登记记录。", "claim": "禁止管理员修改登记记录。", "supported": false}

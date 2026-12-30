@@ -1,0 +1,34 @@
+{"id": "V001", "category": "原文与格式", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 123。", "supported": true}
+{"id": "V002", "category": "原文与格式", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次", "supported": true}
+{"id": "V003", "category": "原文与格式", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次,示例编号为123", "supported": true}
+{"id": "V004", "category": "原文与格式", "evidence": "先核验演示表。第二步不得修改原始批次。", "claim": "第二步不得修改原始批次", "supported": true}
+{"id": "V005", "category": "原文与格式", "evidence": "演示样本的长度应为 1.50 mm。", "claim": "演示样本的长度应为 1.50 mm。", "supported": true}
+{"id": "V006", "category": "原文与格式", "evidence": "演示人员应当登记记录，不得删除历史记录。", "claim": "演示人员应当登记记录，不得删除历史记录。", "supported": true}
+{"id": "V007", "category": "原文与格式", "evidence": "仅限蓝色工单，审核人应记录编号。", "claim": "仅限蓝色工单，审核人应记录编号。", "supported": true}
+{"id": "V008", "category": "原文与格式", "evidence": "示例编号不得小于 20。", "claim": "示例编号不得小于 20。", "supported": true}
+{"id": "V009", "category": "等义改写", "evidence": "演示文件应当由甲组归档。", "claim": "甲组应当归档演示文件。", "supported": true}
+{"id": "V010", "category": "等义改写", "evidence": "演示记录保留期限为 24 个月。", "claim": "演示记录保留期限为两年。", "supported": true}
+{"id": "V011", "category": "等义改写", "evidence": "示例纸张宽度为 1 米。", "claim": "示例纸张宽度为 100 厘米。", "supported": true}
+{"id": "V012", "category": "等义改写", "evidence": "管理员不得删除示例档案。", "claim": "禁止管理员删除示例档案。", "supported": true}
+{"id": "V013", "category": "义务方向", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程不得记录批次，示例编号为 123。", "supported": false}
+{"id": "V014", "category": "义务方向", "evidence": "样本登记人员不得编辑已归档的表格。", "claim": "样本登记人员应当编辑已归档的表格。", "supported": false}
+{"id": "V015", "category": "义务方向", "evidence": "演示文件无需分组编号。", "claim": "演示文件需分组编号。", "supported": false}
+{"id": "V016", "category": "义务方向", "evidence": "应记录样本编号，不得涂改批次编码。", "claim": "不得记录样本编号，应涂改批次编码。", "supported": false}
+{"id": "V017", "category": "数值与单位", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 987。", "supported": false}
+{"id": "V018", "category": "数值与单位", "evidence": "演示样本的长度应为 1.50 mm。", "claim": "演示样本的长度应为 1.50 m。", "supported": false}
+{"id": "V019", "category": "数值与单位", "evidence": "示例偏差应为 -2.5%。", "claim": "示例偏差应为 2.5%。", "supported": false}
+{"id": "V020", "category": "数值与单位", "evidence": "示例表的填写比例为 12%。", "claim": "示例表的填写比例为 12。", "supported": false}
+{"id": "V021", "category": "数值与单位", "evidence": "初审限 2 天，复审限 5 天。", "claim": "初审限 5 天，复审限 2 天。", "supported": false}
+{"id": "V022", "category": "数值与单位", "evidence": "演示编号应大于 10。", "claim": "演示编号应小于 10。", "supported": false}
+{"id": "V023", "category": "主体与条件", "evidence": "仅限蓝色工单，审核人应记录编号。", "claim": "审核人应记录编号。", "supported": false}
+{"id": "V024", "category": "主体与条件", "evidence": "档案应当集中保存，但临时样本除外。", "claim": "档案应当集中保存。", "supported": false}
+{"id": "V025", "category": "主体与条件", "evidence": "演示样本由甲组负责归档。", "claim": "演示样本由乙组负责归档。", "supported": false}
+{"id": "V026", "category": "主体与条件", "evidence": "甲组提交记录，乙组审核。", "claim": "甲组审核，乙组提交记录。", "supported": false}
+{"id": "V027", "category": "主体与条件", "evidence": "样本未核准时禁止归档。", "claim": "样本核准时禁止归档。", "supported": false}
+{"id": "V028", "category": "主体与条件", "evidence": "甲组记录样本编号。乙组核对样本日期。", "claim": "甲组核对样本日期。", "supported": false}
+{"id": "V029", "category": "证据绑定", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 123。", "supported": false, "ids": ["E1", "missing"]}
+{"id": "V030", "category": "证据绑定", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 123。", "supported": false, "ids": []}
+{"id": "V031", "category": "证据绑定", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 123。", "supported": false, "ids": ["E1", "E2"], "second": "此处仅说明文件归档的方法。"}
+{"id": "V032", "category": "证据绑定", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 123。", "supported": true, "ids": ["E1", "E2"], "second": "演示流程应当记录批次，示例编号为 123。"}
+{"id": "V033", "category": "证据绑定", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 123。", "supported": false, "ids": ["E1", "E2"], "second": "演示流程应当记录批次，示例编号为 123。", "second_industry": "乙类"}
+{"id": "V034", "category": "证据绑定", "evidence": "演示流程应当记录批次，示例编号为 123。", "claim": "演示流程应当记录批次，示例编号为 123。", "supported": false, "ids": ["E1", "E2"], "second": "演示流程不得记录批次，示例编号为 123。"}
