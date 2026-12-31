@@ -193,6 +193,17 @@ class ResearchTeam(BaseModel):
     reviewed: bool = False
 
 
+class FollowUpContext(BaseModel, frozen=True):
+    """One-hop provenance and canonical selectors. Never a transcript or evidence cache."""
+
+    parent_run_id: str = Field(pattern=r"^[a-f0-9]{32}$")
+    scope: str = Field(max_length=32)
+    industry: str = Field(max_length=8)
+    parent_as_of: date
+    as_of: date
+    topics: tuple[str, ...] = Field(min_length=1, max_length=4)
+
+
 class RunState(BaseModel):
     """可序列化的运行状态，落 SQLite 作为 checkpoint。"""
 
@@ -200,6 +211,7 @@ class RunState(BaseModel):
     trace_id: str = Field(default_factory=lambda: uuid4().hex[:16])
     question: str
     industry: str = "通用"
+    follow_up: FollowUpContext | None = None
     retrieval_mode: RetrievalMode = "bm25"
     evidence_source: Literal["demo", "official"] = "demo"
     integrated: bool = False
@@ -255,6 +267,13 @@ class RunState(BaseModel):
         )
 
     # ---- 便捷视图 ----
+    @property
+    def research_query(self) -> str:
+        """Resolve elliptical follow-ups from canonical labels only."""
+        if self.follow_up is None:
+            return self.question
+        return self.follow_up.scope + "，请核对" + "、".join(self.follow_up.topics) + "的法规依据。"
+
     @property
     def supported_claims(self) -> list[Claim]:
         ok = {v.claim_id for v in self.verifications if v.status == ClaimStatus.SUPPORTED}

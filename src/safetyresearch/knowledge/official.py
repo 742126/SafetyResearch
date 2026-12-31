@@ -23,7 +23,7 @@ from ..tools import dense
 from ..tools.bm25 import CorpusIndex
 from ..tools.ranking import rank
 from ..tools.security import sanitize_evidence
-from . import discovery, intent, practice
+from . import discovery, follow_up, intent, practice
 from . import topics as review_topics
 from .library import (
     ARTICLE,
@@ -235,7 +235,15 @@ def plan(state: RunState, emit):
             emit("plan.article", name + " 第" + refs[0] + "条")
             return [SubQuestion(id="Q1", text=query, focus_keywords=[name], acceptance="精确条号")]
         query = query.replace("中华人民共和国", "").replace(clean(name), "")
-    if state.integrated and not explicit and (assignment := review_topics.select(state)):
+    assignment = None
+    if state.follow_up:
+        assignment = follow_up.assignment(state)
+        if not assignment:
+            return stop("追问的专题或适用条件已经变化，请新建任务。")
+        emit("context.follow_up", f"{state.follow_up.scope} · 按本次基准日重新检索")
+    elif state.integrated and not explicit:
+        assignment = review_topics.select(state)
+    if assignment:
         selected_scope, tasks, checklist = assignment
         if selected_scope.document not in names:
             return stop(UNAVAILABLE)
@@ -670,6 +678,12 @@ def report(state):
         "> 仅核对本地版本、条号和正文。未确认全部修订、废止或现场适用条件，不作合规认定或作业许可。",
         "",
     ]
+    if ctx := state.follow_up:
+        lines.extend([
+            f"追问来源 `{ctx.parent_run_id}` · {ctx.scope} · 原基准日 {ctx.parent_as_of}",
+            "本次仅沿用专题和行业，按本次基准日重新检索与核验。",
+            "",
+        ])
     if state.integrated and state.supported_claims and not state.abstention:
         # Render untrusted user input as plain text, never raw Markdown/HTML.
         import html

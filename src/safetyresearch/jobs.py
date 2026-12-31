@@ -11,7 +11,7 @@ from contextlib import contextmanager
 from uuid import uuid4
 
 from .config import Settings
-from .models import Phase, ResearchRequest, RunState
+from .models import FollowUpContext, Phase, ResearchRequest, RunState
 from .orchestrator import Orchestrator
 from .store import RunStore
 from .tools.bm25 import CorpusIndex
@@ -53,7 +53,9 @@ class Jobs:
             with self.lock:
                 self.active.remove(run_id)
 
-    def submit(self, request: ResearchRequest) -> tuple[RunState, Future]:
+    def submit(
+        self, request: ResearchRequest, *, follow_up: FollowUpContext | None = None,
+    ) -> tuple[RunState, Future]:
         if not self.slots.acquire(blocking=False):
             raise Busy
         try:
@@ -62,7 +64,7 @@ class Jobs:
             with self.lock:
                 self.active.add(run_id)
             try:
-                queued = engine.prepare(request, run_id)
+                queued = engine.prepare(request, run_id, follow_up=follow_up)
                 future = self.pool.submit(self._execute, engine, run_id)
             except Exception:
                 with self.lock:

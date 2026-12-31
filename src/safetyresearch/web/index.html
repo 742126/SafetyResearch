@@ -201,6 +201,11 @@
     .library-meta a{font-size:13px;margin-left:auto}
     .library-actions{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:12px 0}
     .library-actions .hint{margin:0}
+    .follow-up .library-actions button{width:auto;margin:0;padding:7px 12px;font-size:13px;border:1px solid transparent}
+    .follow-up .library-actions button[aria-pressed="true"]{background:#0f527e;color:#fff;border-color:#0f527e}
+    .follow-up input[type="date"]{padding:6px 9px;border:1px solid #c6d9e9;border-radius:8px;background:white;color:#133f62}
+    .follow-up .library-actions button[type="submit"]{margin-left:auto}
+    @media print{.follow-up{display:none}}
     #researchDate{width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:10px;font:inherit}
     #compare {width:100%;margin-top:8px}
     .rag-table {width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed}
@@ -1049,6 +1054,98 @@
         refreshLocal();
       }catch(err){if(seq===fileVersion)$("fileHint").textContent=err instanceof TypeError?"请使用 UTF-8 编码。":err.message;}
     };
+    function renderFollowUp(root, data) {
+      const parent = data.follow_up;
+      if (parent) {
+        const trail = el("div", "library-actions");
+        const back = el("button", "ghost", "查看上一次研究");
+        back.type = "button";
+        back.onclick = () => openRun(parent.parent_run_id, true);
+        trail.append(back, el("span", "hint", parent.scope + "，基准日 " +
+          parent.parent_as_of + " → " + parent.as_of + "。本次证据已单独检索。"));
+        root.append(trail);
+      }
+      const options = data.follow_up_options;
+      if (!options) return;
+
+      const panel = el("details", "sr-box follow-up");
+      panel.append(el("summary", null, "接着问 · " + options.scope),
+        el("p", "hint", "只沿用本专题和行业，默认沿用原基准日。选择下列事项或输入追问，单独检索原文，不沿用旧结论。"));
+      const form = el("form");
+      const tags = el("div","library-actions");
+      const question = el("input");
+      question.type = "text";
+      question.required = true;
+      question.minLength = 2;
+      question.maxLength = 240;
+      question.setAttribute("aria-label", "同专题追问");
+      question.placeholder = "输入同专题的新问题，或点击上方事项";
+      const status = el("div", "hint");
+      status.setAttribute("role", "status");
+      const selected = new Set();
+      const choices = [];
+      function syncTags() {
+        for (const button of choices) {
+          const on = selected.has(button.textContent);
+          button.setAttribute("aria-pressed", String(on));
+          button.className = "ghost";
+        }
+      }
+      for (const topic of options.topics) {
+        const button = el("button", "ghost", topic);
+        button.type = "button";
+        button.onclick = () => {
+          if (selected.has(topic)) selected.delete(topic);
+          else if (selected.size < options.limit) selected.add(topic);
+          else { status.textContent = "一次最多选择 " + options.limit + " 项。"; return; }
+          question.value = [...selected].join("、");
+          status.textContent = "";
+          syncTags();
+        };
+        choices.push(button);
+        tags.append(button);
+      }
+      syncTags();
+      question.oninput = () => { selected.clear(); syncTags(); status.textContent = ""; };
+      const day = el("input");
+      day.type = "date";
+      day.value = options.as_of;
+      day.max = $("researchDate").max;
+      day.required = true;
+      day.setAttribute("aria-label","追问基准日");
+      const submit = el("button","primary","重新检索");
+      submit.type = "submit";
+      const actions = el("div","library-actions");
+      actions.append(el("span","hint",options.industry + "，基准日"), day, submit);
+      form.append(tags,question,actions,status);
+      panel.append(form);
+      root.append(panel);
+
+      form.onsubmit = async event => {
+        event.preventDefault();
+        if (submit.disabled || activeRunId !== data.run_id) return;
+        const text = question.value.trim();
+        if (text.length < 2) { status.textContent = "请输入至少两个字。"; return; }
+        const before = generation;
+        for (const control of form.elements) control.disabled = true;
+        status.textContent = "正在创建新的检索任务…";
+        try {
+          const response = await api("/runs/" + encodeURIComponent(data.run_id) + "/follow-up", {
+            method: "POST", body: JSON.stringify({question: text, as_of: day.value}),
+          });
+          loadRuns();
+          if (generation !== before || activeRunId !== data.run_id) return;
+          const id = stopWatching();
+          activeRunId = response.run_id;
+          follow(response.run_id, id, text, false);
+        } catch (err) {
+          status.textContent = err.message;
+        } finally {
+          for (const control of form.elements) control.disabled = false;
+        }
+      };
+    }
+
     function renderSummary(data) {
       activeRunId = data.run_id;
       $("emptyState").hidden = true;
@@ -1075,6 +1172,7 @@
       left.append(sub);
       head.append(left, phaseBadge(data.phase));
       root.append(head);
+      renderFollowUp(root, data);
 
       const stats = el("div", "stats");
       addStat(stats, data.evidence ?? 0, "证据");

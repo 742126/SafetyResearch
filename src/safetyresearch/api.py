@@ -10,6 +10,8 @@ from pathlib import Path
 from typing import Any, Literal
 
 from fastapi import FastAPI, Header, HTTPException, Query, Request
+from fastapi.exception_handlers import request_validation_exception_handler
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import (
     HTMLResponse,
     JSONResponse,
@@ -25,7 +27,7 @@ from .config import Settings
 from .domain.findings import Change, Observation
 from .evaluation import brief, lab
 from .jobs import STOPPED, Busy, Jobs
-from .knowledge import official, topics
+from .knowledge import follow_up, official, topics
 from .knowledge.library import Lookup, library
 from .mcp_server import get_clause
 from .models import ResearchRequest, RunState
@@ -58,12 +60,14 @@ class ApprovalRequest(BaseModel):
     note: str = ""
 
 
-def _summary(state: RunState) -> dict[str, Any]:
+def _summary(state: RunState, top_k: int = 4) -> dict[str, Any]:
     state = official.reviewed_view(state)
     return {
         "run_id": state.run_id,
         "trace_id": state.trace_id,
         "question": state.question,
+        "follow_up": state.follow_up.model_dump(mode="json") if state.follow_up else None,
+        "follow_up_options": follow_up.options(state, top_k),
         "industry": state.industry,
         "retrieval_mode": state.retrieval_mode,
         "evidence_source": state.evidence_source,
@@ -242,12 +246,39 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     @app.post("/research")
     def research(request: ResearchRequest) -> dict[str, Any]:
         _, future = jobs.submit(guard(request))
-        return _summary(future.result())
+        return _summary(future.result(), settings.retrieve_top_k)
 
     @app.post("/runs", status_code=202)
     def submit(request: ResearchRequest) -> dict[str, Any]:
         state, _ = jobs.submit(guard(request))
         return {"run_id": state.run_id, "trace_id": state.trace_id, "phase": state.phase.value}
+
+    @app.post("/runs/{run_id}/follow-up", status_code=202)
+    def submit_follow_up(run_id: str, body: follow_up.FollowUpRequest):
+        """Create a fresh investigation under the parent's reviewed topic, never resume it."""
+        parent = jobs.store.load(run_id)
+        if parent is None:
+            raise HTTPException(status_code=404, detail="原任务不存在")
+        try:
+            request, context = follow_up.prepare(parent, body, settings.retrieve_top_k)
+        except follow_up.Unavailable as exc:
+            raise HTTPException(status_code=409, detail=str(exc)) from exc
+        except ValueError as exc:
+            raise HTTPException(status_code=422, detail=str(exc)) from exc
+        state, _ = jobs.submit(request, follow_up=context)
+        return {
+            "run_id": state.run_id, "trace_id": state.trace_id,
+            "phase": state.phase.value, "follow_up": context.model_dump(mode="json"),
+        }
+
+    @app.exception_handler(RequestValidationError)
+    async def validation_error(request: Request, exc: RequestValidationError):
+        if request.scope.get("endpoint") is submit_follow_up:
+            # FastAPI's default validation body can echo an entire rejected input.
+            return JSONResponse(status_code=422, content={
+                "detail": "请提交 2 至 240 字的简短追问并检查日期，勿提交个人信息或附加字段。"
+            })
+        return await request_validation_exception_handler(request, exc)
 
     @app.get("/runs/{run_id}/stream")
     async def progress(
@@ -281,7 +312,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         if state is None:
             raise HTTPException(status_code=404, detail="run 不存在")
         return {
-            **_summary(state),
+            **_summary(state, settings.retrieve_top_k),
             "running": running,
             "resumable": state.phase not in STOPPED and not running,
         }
@@ -327,7 +358,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise HTTPException(status_code=409, detail=str(exc)) from exc
         except KeyError as exc:
             raise HTTPException(status_code=404, detail=str(exc)) from exc
-        return _summary(state)
+        return _summary(state, settings.retrieve_top_k)
 
     @app.post("/runs/{run_id}/approve")
     def approve(run_id: str, body: ApprovalRequest) -> dict[str, Any]:
@@ -338,7 +369,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
             raise HTTPException(status_code=404, detail=str(exc)) from exc
         except ValueError as exc:
             raise HTTPException(status_code=409, detail=str(exc)) from exc
-        return _summary(state)
+        return _summary(state, settings.retrieve_top_k)
 
     @app.get("/runs/{run_id}/findings")
     def list_findings(run_id: str) -> dict:

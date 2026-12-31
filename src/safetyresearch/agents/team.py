@@ -22,7 +22,7 @@ class LawResearcher:
         keywords = list(dict.fromkeys(q.focus_keywords[1] for q in questions))
         query = SubQuestion(
             id="initial",
-            text=self.state.question,
+            text=self.state.research_query,
             acceptance="专题初检",
             focus_keywords=[self.state.team.document, *keywords],
         )

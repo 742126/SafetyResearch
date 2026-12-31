@@ -137,7 +137,7 @@ def synthesize(state, llm, emit):
         articles.append(
             {"title": item.title, "section": item.section, "sentences": sentences, "topics": topics}
         )
-    context = {"question": state.question, "as_of": str(state.as_of), "articles": articles}
+    context = {"question": state.research_query, "as_of": str(state.as_of), "articles": articles}
     if len(dump(context)) > 16000:
         return finish("budget", "生成上下文过长，仅展示原文")
     try:
@@ -188,7 +188,7 @@ def synthesize(state, llm, emit):
                 if getattr(p, kind)
             ]
             payload = {
-                "question": state.question,
+                "question": state.research_query,
                 "items": [
                     {
                         "title": evidence[p.evidence_id].title,

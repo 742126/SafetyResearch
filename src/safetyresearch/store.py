@@ -94,11 +94,12 @@ class RunStore:
             return None
         return RunState.model_validate(json.loads(row["state_json"]))
 
-    def list_runs(self, limit: int = 20, source: str | None = None) -> list[dict[str, str]]:
+    def list_runs(self, limit: int = 20, source: str | None = None) -> list[dict[str, str | None]]:
         with closing(self._connect()) as conn:
             rows = conn.execute(
                 """
-                SELECT run_id, trace_id, question, industry, phase, created_at, updated_at
+                SELECT run_id, trace_id, question, industry, phase, created_at, updated_at,
+                       json_extract(state_json, '$.follow_up.parent_run_id') AS parent_run_id
                 FROM runs WHERE ? IS NULL OR COALESCE(json_extract(state_json,'$.evidence_source'),'demo')=?
                 ORDER BY updated_at DESC LIMIT ?
                 """,

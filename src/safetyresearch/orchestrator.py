@@ -17,6 +17,7 @@ from .logging_utils import get_logger
 from .models import (
     Claim,
     ClaimStatus,
+    FollowUpContext,
     Phase,
     ResearchRequest,
     RunState,
@@ -68,9 +69,13 @@ class Orchestrator:
         self._loop(state)
         return state
 
-    def prepare(self, request: ResearchRequest, run_id: str | None = None) -> RunState:
+    def prepare(
+        self, request: ResearchRequest, run_id: str | None = None,
+        *, follow_up: FollowUpContext | None = None,
+    ) -> RunState:
         """Persist a resumable INIT snapshot before the client receives a task ID."""
         state = RunState.new(request)
+        state.follow_up = follow_up
         if run_id:
             state.run_id = run_id
         self._set_limits(state)
