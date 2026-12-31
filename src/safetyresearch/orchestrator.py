@@ -156,17 +156,22 @@ class Orchestrator:
                     state.phase = Phase.FAILED
                     break
                 current = state.phase
+                outcome = "interrupted"
                 started = perf_counter()
                 try:
                     self._step(state, max_replans=state.max_replans)
+                    outcome = "failed" if state.phase == Phase.FAILED else "ok"
                 except Exception as exc:  # 编排层兜底：单点异常不炸整个进程
+                    outcome = "failed"
                     logger.exception("阶段执行失败: %s", current.value)
                     state.errors.append(f"{current.value}: {exc}")
                     state.phase = Phase.FAILED
                     break
                 finally:
+                    # The event's phase column may already point to the next step.
+                    elapsed_ms = 1000 * (perf_counter() - started)
                     self._emit("orchestrator", "stage.elapsed",
-                               f"{current.value} {1000 * (perf_counter()-started):.1f} ms")
+                               f"{current.value} {elapsed_ms:.1f} ms {outcome}")
                 state.step_count += 1
                 state.updated_at = utc_now()
                 checkpoint()

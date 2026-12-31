@@ -58,6 +58,12 @@ macOS 或 Linux 将解释器路径换为 .venv/bin/python，使用 export SR_OFF
 
 在本地配置模型并关闭离线模式后，普通控制台默认勾选 AI 整理报告，可在提交前关闭。模型只根据通过核验的条文撰写总述与分项解读。第二次调用对照原句复核总述和各字段。任何一个支撑要点被删除，总述也会随之撤下。模型可能遗漏例外或误判，使用时请展开同条未解读原句核对。历史报告不会因查看而重新计费。可打印为 PDF、下载 Markdown 或进入评审页。
 
+## 报告慢在哪一步
+
+运行 [`python scripts/stage_demo.py`](scripts/stage_demo.py)，在临时 SQLite 库串行回放 44 道内部题。一次离线 BM25 回放记录了 308 次阶段计时，7 个阶段中检索阶段的 P95 最高。脚本关闭模型生成，任务完成只说明流程走完。引用质量用下方实验单独检查。
+
+已有测试库可以运行 `python -m safetyresearch.stage_metrics --db ./test.sqlite3 --last 100`。[只读诊断工具](src/safetyresearch/stage_metrics.py)按最近更新的任务统计状态，按实际执行的阶段统计成功、失败、中断及 P50、P95。恢复后同一任务可有多次尝试。输出不包含问题、证据或任务编号。详见[计时口径、复现实测与旧数据兼容](docs/stage_metrics.md)。
+
 ## 可复现实验
 
 在根目录新开终端，激活虚拟环境或将 python 替换为上面的虚拟环境解释器。
